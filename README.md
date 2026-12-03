@@ -13,11 +13,7 @@ Built for **Hack Club, Week 4: Displays Week** ("Design with Displays").
 
 ## The idea
 
-A motion sensor measures how hard the device is being disturbed, and that measurement drives a particle simulation drawn on a color TFT.
-
-- **At rest:** gravity wins and the particles settle into a layer, like sediment.
-- **Disturbed:** the acceleration reading becomes an "agitation" value that gives the particles random kicks, so they disperse rapidly.
-- **After the disturbance:** agitation decays over time and the particles slowly resettle.
+A motion sensor detects movement and uses the readings to control a particle simulation on a colour TFT screen. At rest, the particles settle at the bottom like sediment. When disturbed, they scatter across the screen due to random movements. As the device becomes stable again, the particles gradually settle back into place.
 
 ## Status
 
@@ -151,12 +147,10 @@ README.md
   3. For each particle: apply gravity, add a random kick scaled by `E`, apply drag, bounce off the walls.
 - Optional: use the gravity vector so particles slosh when the device is tilted.
 
-## Design notes and known issues
+## Design notes
 
-- **Through-hole pin tails:** header pins come out on the opposite side of the board. Keep them clear of other parts, and never let them touch the battery or the Pico's underside test pads. Clip them flush after soldering and cover with Kapton tape.
-- **Backlight:** some ST7789 modules take BLK as a logic input, others use it as the LED cathode. Test the module before deciding whether the MOSFET is needed.
+- **Through-hole pin tails:** header pins come out on the opposite side of the board. Keep them clear of other parts, and never let them touch the battery or the Pico's underside test pads.
 - **LiPo polarity:** many cells use the opposite polarity to the standard JST connector. Check the cell's red and black wires against the connector before plugging in.
-- **Module sizes:** the footprints use typical dimensions. Measure the real modules before ordering boards.
 
 ## Safety
 
